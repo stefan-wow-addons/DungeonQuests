@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: DungeonQuests
+## Version: 1.0.0
+## Notes: Dungeon quest radar: what to pick up, turn in or do here, now and soon. /dq
+## SavedVariables: DungeonQuestsDB
+## SavedVariablesPerCharacter: DungeonQuestsCharDB
+
+Data.lua
+DungeonQuests.lua
